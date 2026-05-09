@@ -1,0 +1,20 @@
+{
+  "name": "codebase-investigator",
+  "version": "1.0.0",
+  "description": "Standalone clone of Google Gemini CLI's Codebase Investigator subagent",
+  "type": "module",
+  "main": "dist/agent-definition.js",
+  "types": "dist/agent-definition.d.ts",
+  "scripts": {
+    "build": "tsc",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "zod": "^3.23.0"
+  },
+  "devDependencies": {
+    "typescript": "^5.5.0",
+    "@types/node": "^22.0.0"
+  },
+  "license": "Apache-2.0"
+}
